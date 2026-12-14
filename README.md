@@ -1,4 +1,3 @@
-[Uploading readme_md.md…]()
 # Email Risk Analyzer
 
 A rule-based Python tool that scans emails for common phishing indicators, extracts and inspects embedded URLs using regular expressions, calculates a risk score, and explains why each email was flagged.
